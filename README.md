@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Mai Asaad — Portfolio (v2)
 
 A React + Vite + Tailwind rebuild of [maii-assad/Portofolio](https://github.com/maii-assad/Portofolio), styled as a developer/editor-inspired interface — sections read like file tabs, tech stacks render as "imports," and project cards carry test-status badges, tying the visual design to a real front-end + QA background.
