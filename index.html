@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Mai Asaad — Front-End Developer</title>
+    <meta name="description" content="Mai Asaad is a front-end developer specializing in React and TypeScript, with a QA test-automation background. Based in Qena, Egypt." />
+    <meta name="author" content="Mai Asaad" />
+    <meta name="keywords" content="Mai Asaad, Front-End Developer, React Developer, TypeScript, Web Developer, Egypt, QA Engineer, Portfolio" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mai Asaad — Front-End Developer" />
+    <meta property="og:description" content="Front-end developer specializing in React and TypeScript, with a QA test-automation background." />
+    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:url" content="https://mai-asaad.dev" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mai Asaad — Front-End Developer" />
+    <meta name="twitter:description" content="Front-end developer specializing in React and TypeScript, with a QA test-automation background." />
+    <meta name="twitter:image" content="/og-image.png" />
+
+    <meta name="theme-color" content="#0B1220" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('mai-portfolio-theme');
+          var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          if (theme === 'dark') document.documentElement.classList.add('dark');
+        } catch (e) {}
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Mai Asaad",
+        "jobTitle": "Front-End Developer",
+        "url": "https://mai-asaad.dev",
+        "sameAs": [
+          "https://github.com/maii-assad",
+          "https://linkedin.com/in/mai-asaad"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Qena",
+          "addressCountry": "EG"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
